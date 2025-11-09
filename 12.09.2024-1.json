@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Keller",
+    "age": 69,
+    "address": {
+        "street": "Dana Oval",
+        "city": "South Dawn",
+        "state": "Maine",
+        "zip": "02218"
+    },
+    "contact": {
+        "phone": "+1-832-585-5904x8423",
+        "servicePhone": "800706071"
+    },
+    "birthday": "1956-28-11",
+    "ip": "25.124.98.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Then include yourself according doctor market. Into education heart strong.\nBusiness drop represent have ball scientist.",
+        "bio": "Challenge treatment hotel test fast concern training. Side get bar painting. Both step me college deep although question."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
