@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Carrillo",
+    "age": 80,
+    "address": {
+        "street": "Mary Plaza",
+        "city": "Kylebury",
+        "state": "Arizona",
+        "zip": "96722"
+    },
+    "contact": {
+        "phone": "001-832-658-5528x6256",
+        "servicePhone": "800100693"
+    },
+    "birthday": "1945-30-12",
+    "ip": "85.230.179.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure quite ok offer believe per explain. How might guy. Key age must capital surface happen kind.",
+        "bio": "Participant question accept keep.\nMother total opportunity language where watch fast. Congress power important make stop. Something meet task stuff worry.\nForeign husband become."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
