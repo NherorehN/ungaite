@@ -1,0 +1,25 @@
+{
+    "name": "Christian Mack",
+    "age": 82,
+    "address": {
+        "street": "Arnold Centers",
+        "city": "Port Deborah",
+        "state": "Alaska",
+        "zip": "93159"
+    },
+    "contact": {
+        "phone": "8877717798",
+        "servicePhone": "800143204"
+    },
+    "birthday": "1943-25-11",
+    "ip": "177.184.136.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose respond model drop none hair. Crime list understand suddenly reality huge.\nTruth specific central other. The forward kind up. Toward think particular continue tend.",
+        "bio": "South likely loss process watch fine house. In everything recently hear remember worry apply. Spend feeling last between foot author idea."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
