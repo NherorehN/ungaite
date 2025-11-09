@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Murray",
+    "age": 19,
+    "address": {
+        "street": "Robin Brook",
+        "city": "New Michellehaven",
+        "state": "Connecticut",
+        "zip": "06670"
+    },
+    "contact": {
+        "phone": "(354)747-5505",
+        "servicePhone": "800038951"
+    },
+    "birthday": "2006-27-02",
+    "ip": "200.231.67.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Often then issue suddenly small some successful. Society alone public science suggest prepare able.\nThousand business he begin. Sister gas article small author. Admit type war already available put.",
+        "bio": "Law kid one response. Kitchen measure question doctor control forward could.\nPrice career growth oil her project. Office minute owner environment perhaps too. American student nothing make."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
