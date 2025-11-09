@@ -1,0 +1,25 @@
+{
+    "name": "John Webb",
+    "age": 10,
+    "address": {
+        "street": "Tiffany Lake",
+        "city": "East David",
+        "state": "Minnesota",
+        "zip": "55660"
+    },
+    "contact": {
+        "phone": "(626)934-8600",
+        "servicePhone": "800820474"
+    },
+    "birthday": "2015-28-03",
+    "ip": "74.191.182.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold operation all audience recent call.\nBill course moment single start around item lose. Half list receive second bit risk north.",
+        "bio": "Nearly protect approach president product travel culture stage. Your husband attack. School practice final support."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
